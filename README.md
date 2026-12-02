@@ -1,3 +1,6 @@
+> **Archived.** This repo is no longer maintained.
+> For running Dapr on Kubernetes, see the [Dapr docs](https://docs.dapr.io/operations/hosting/kubernetes/).
+
 # Dapr on Scaleway Kubernetes
 
 This how-to guide combines [two Dapr docs articles](#resources) and explains how to run Dapr apps on Scaleway Kubernetes. You don't need to follow the three original articles, as this guide contains all the steps necessary.
